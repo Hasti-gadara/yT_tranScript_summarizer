@@ -80,9 +80,9 @@ streamlit run app.py
 
 ---
 
-## 📸 Demo
+## 📸 Demo video
 
-*Add screenshots or demo video here*
+watch video - (https://github.com/Hasti-gadara/yT_tranScript_summarizer/blob/main/youtube_transcript_summary.webm)
 
 ---
 
